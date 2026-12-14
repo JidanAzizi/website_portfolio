@@ -59,7 +59,7 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    role: "Software Development - Recruitment System Bakrie & Brothers",
+    role: "Software Development, Recruitment System Bakrie & Brothers",
     org: "Bakrie & Brothers",
     year: "2026",
     featured: false,
